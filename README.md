@@ -65,6 +65,9 @@ The processor consists of the following modules:
 
 ### Datapath Overview
 
+<img width="1256" height="233" alt="image" src="https://github.com/user-attachments/assets/3d1a3e4c-d251-4fa3-b591-0a1b9dbe599a" />
+
+
 ```
            +----------------+
            | Program Counter|
@@ -197,6 +200,8 @@ Verification includes:
 
 ---
 
+
+
 ## Future Improvements
 
 - Support for remaining RV32I instructions
@@ -212,4 +217,4 @@ Verification includes:
 
 **Shantinikethan Sidharth**
 
-Bachelor of Technology in Electronics and Communication Engineering
+Bachelor of Technology in VLSI Design and Technology
