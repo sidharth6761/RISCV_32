@@ -178,6 +178,8 @@ Each instruction completes within a **single clock cycle** through the following
 
 ## Simulation
 
+<img width="1920" height="1080" alt="Screenshot 2026-07-15 211554" src="https://github.com/user-attachments/assets/98dabb96-954c-4e4a-a2ca-5c05de875ab4" />
+
 The processor was verified using **Xilinx Vivado** through RTL simulation.
 
 Verification includes:
